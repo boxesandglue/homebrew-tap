@@ -1,26 +1,26 @@
 class Xts < Formula
   desc "XML-based PDF typesetting system"
   homepage "https://github.com/speedata/xts"
-  version "0.1.22"
+  version "0.1.23"
   license "AGPL-3.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/speedata/xts/releases/download/v#{version}/xts-macos-arm64.zip"
-      sha256 "2f7e825e301cb9a0af16538b6de644d3af7bcca1ce6e11fd2d0a49977e20894b"
+      sha256 "02ce2bae0558ab8403c9229ed292d2a7f108c37d591910f09cae57f607fe1e7b"
     else
       url "https://github.com/speedata/xts/releases/download/v#{version}/xts-macos-amd64.zip"
-      sha256 "256def40bbf34be3449edd2f117d9b88d46ab6de06c3f7e7f76f69f34b04a3d5"
+      sha256 "ba06fef9a43c49adcea3247d5f8cdd36fb757c1e8bcb69decb2f0e8d0f27a5f3"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/speedata/xts/releases/download/v#{version}/xts-linux-arm64.tar.gz"
-      sha256 "b1d200795139b8b604af529efa73a76ed2a9b908885056b6b13f7eda0452a2fb"
+      sha256 "6514212582416e7ca21567d85c3d3b4b2211fc7c7a050a6a75de3a8d54e1703b"
     else
       url "https://github.com/speedata/xts/releases/download/v#{version}/xts-linux-amd64.tar.gz"
-      sha256 "bceadb44e1de2e6e9664794bebe69e41beee9773c5a8e38dd54b409a5f334066"
+      sha256 "38e6aa5911e88e3a65c69dff05203315a93744b0159b8abe3dc9fb0a98d8d7f9"
     end
   end
 
