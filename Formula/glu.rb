@@ -1,26 +1,26 @@
 class Glu < Formula
   desc "Lua-based PDF creation tool using boxes and glue"
   homepage "https://github.com/boxesandglue/glu"
-  version "0.0.70"
+  version "0.0.71"
   license "AGPL-3.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/boxesandglue/glu/releases/download/v#{version}/glu-macos-arm64.tar.gz"
-      sha256 "3a6853214c1a3f780336e6d41749e4d44a0a950a3b52f3110259a8688959ce79"
+      sha256 "67fba2b51e97c9624bc5dbd7a14d01127e4d211f4b8bebde4a66783a59c2506a"
     else
       url "https://github.com/boxesandglue/glu/releases/download/v#{version}/glu-macos-amd64.tar.gz"
-      sha256 "e5a7a2bd4e3ac50962192cdaa07ecfab780c8b73595e0e5ba2300fe53993908e"
+      sha256 "d152870b656a173f4303743716f3d5eb10dff2196004d78cd997c721af7e8dd7"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/boxesandglue/glu/releases/download/v#{version}/glu-linux-arm64.tar.gz"
-      sha256 "1c7a9b573116887efeeb40d8c5983ae29b400f0a77b95e3957ee28406209df2a"
+      sha256 "846e685ba74b03ade1b600896959b8f1e9ef0b36b3410eb6b330bc1a27be45e5"
     else
       url "https://github.com/boxesandglue/glu/releases/download/v#{version}/glu-linux-amd64.tar.gz"
-      sha256 "05033874050edfca0b4ebb7bf0d84ed38681014e6523c6f40e51d7a6545f0c5b"
+      sha256 "29036865b80a472fa4a5299d658ef4b93fcc9da3ad8d0a05ef90cf3eef560a27"
     end
   end
 
